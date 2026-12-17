@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" fill="none">
+  <!-- Translucent fast-beating back wing blur -->
+  <path d="M54 44 C34 14, 18 12, 24 30 C30 41, 44 46, 54 44 Z" fill="#2E9D8F" opacity="0.38"/>
+  <!-- Translucent fast-beating front wing -->
+  <path d="M57 46 C44 12, 29 8, 32 28 C35 41, 47 48, 57 46 Z" fill="#187E73" opacity="0.72" stroke="#7AE5D2" stroke-width="1.3"/>
+  <!-- Forked dark teal tail -->
+  <path d="M40 53 L18 62 L28 57 L20 69 L44 58 Z" fill="#123C42"/>
+  <!-- Compact shimmering emerald body -->
+  <ellipse cx="56" cy="51" rx="16.5" ry="10.5" fill="#1E9B63"/>
+  <ellipse cx="56" cy="56" rx="13" ry="6" fill="#E7F3EE"/>
+  <!-- Iridescent emerald crown -->
+  <circle cx="72" cy="42" r="9.5" fill="#1BA366"/>
+  <!-- Glowing ruby-red gorget throat -->
+  <path d="M68 46 C73 44, 79 45, 81 50 C77 54, 70 53, 66 50 Z" fill="#DC1F49"/>
+  <path d="M71 47 C74 46.5, 77 47, 79 49" stroke="#FF7B99" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Slender needle-like hummingbird bill -->
+  <path d="M81 40.5 L117 41.5 L81 43.2 Z" fill="#1B2125"/>
+  <!-- Crisp tiny eye with white post-ocular spot -->
+  <circle cx="74.5" cy="40.2" r="2.7" fill="#101518"/>
+  <circle cx="75.2" cy="39.5" r="0.85" fill="#FFFFFF"/>
+  <circle cx="71" cy="39.5" r="1.2" fill="#FFFFFF" opacity="0.9"/>
+</svg>

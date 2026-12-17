@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" fill="none">
+  <!-- Dramatic extra-long graduated cerulean-blue tail with crisp WHITE tips! -->
+  <path d="M46 53 L4 66 L7 71 L49 59 Z" fill="#1877C9"/>
+  <path d="M4 66 L14 63 L16 68 L7 71 Z" fill="#FFFFFF"/>
+  <path d="M44 56 L13 73 L17 77 L48 61 Z" fill="#125FA4"/>
+  <path d="M13 73 L22 69 L24 73 L17 77 Z" fill="#FFFFFF"/>
+  <!-- Vibrant cerulean-blue magpie body -->
+  <ellipse cx="64" cy="51" rx="20" ry="13.5" fill="#1C88DB"/>
+  <ellipse cx="65" cy="56" rx="15" ry="7.5" fill="#4BA8F0" opacity="0.65"/>
+  <!-- Rich chestnut-brown wings -->
+  <path d="M48 48 C53 27, 71 24, 77 41 C70 50, 57 54, 48 48 Z" fill="#8C3B26" stroke="#5E2416" stroke-width="1.5"/>
+  <path d="M55 41 C61 34, 68 34, 72 39" stroke="#B65B40" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Rich chestnut-brown hooded head & neck -->
+  <path d="M74 44 C76 30, 88 26, 96 33 C98 40, 92 48, 81 49 Z" fill="#7D3220"/>
+  <!-- Signature coral-red stout beak -->
+  <path d="M94 33 L112 36.5 L94 40.5 Z" fill="#E94B3C"/>
+  <path d="M96 35 L108 36.5" stroke="#FF8F84" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Coral-red eye ring & sharp eye -->
+  <circle cx="88.5" cy="35" r="4.1" fill="#E94B3C"/>
+  <circle cx="88.5" cy="35" r="2.6" fill="#171412"/>
+  <circle cx="89.3" cy="34.2" r="0.9" fill="#FFFFFF"/>
+  <!-- Distinctive coral-red legs trailing in flight -->
+  <path d="M58 63 L52 74 L48 76 M64 63 L59 74 L55 76" stroke="#E94B3C" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

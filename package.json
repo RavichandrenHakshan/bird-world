@@ -1,0 +1,30 @@
+{
+  "name": "bird-world",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bird World — A modern international bird discovery & wildlife photography platform with a special focus on the avifauna of Sri Lanka.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:init": "node src/lib/init-db.js"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "next": "^15.2.4",
+    "pg": "^8.14.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "eslint": "^9.22.0",
+    "eslint-config-next": "^15.2.4",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}

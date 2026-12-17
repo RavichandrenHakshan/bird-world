@@ -1,0 +1,102 @@
+{
+  "sounds": {
+    "kingfisher": {
+      "file": "/game-assets/sounds/kingfisher.wav",
+      "title": "File:Common kingfisher call recorded in December 2015 at Anjarle, Ratnagiri.wav",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Common_kingfisher_call_recorded_in_December_2015_at_Anjarle%2C_Ratnagiri.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "audio/wav",
+      "license": "CC BY-SA 4.0",
+      "size": 332182
+    },
+    "peacock": {
+      "file": "/game-assets/sounds/peacock.ogg",
+      "title": "File:Indian Peafowl.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Indian_Peafowl.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "license": "Public domain",
+      "size": 195829
+    },
+    "parrot": {
+      "file": "/game-assets/sounds/parrot.mp3",
+      "title": "File:Psittacula krameri - Rose-ringed Parakeet XC553257.mp3",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Psittacula_krameri_-_Rose-ringed_Parakeet_XC553257.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "audio/mpeg",
+      "license": "CC BY-SA 4.0",
+      "size": 142768
+    },
+    "eagle": {
+      "file": "/game-assets/sounds/eagle.mp3",
+      "title": "File:Haliaeetus leucogaster - White-bellied Sea Eagle XC492979.mp3",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Haliaeetus_leucogaster_-_White-bellied_Sea_Eagle_XC492979.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "audio/mpeg",
+      "license": "CC BY-SA 4.0",
+      "size": 848755
+    },
+    "owl": {
+      "file": "/game-assets/sounds/owl.mp3",
+      "title": "File:Strix aluco - Tawny Owl XC603209.mp3",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Strix_aluco_-_Tawny_Owl_XC603209.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "audio/mpeg",
+      "license": "CC BY-SA 4.0",
+      "size": 201548
+    },
+    "hummingbird": {
+      "file": "/game-assets/sounds/hummingbird.mp3",
+      "title": "File:Amazilia amazilia - Amazilia Hummingbird XC250456.mp3",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Amazilia_amazilia_-_Amazilia_Hummingbird_XC250456.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "audio/mpeg",
+      "license": "CC BY-SA 4.0",
+      "size": 194498
+    },
+    "blue-magpie": {
+      "file": "/game-assets/sounds/blue-magpie.ogg",
+      "title": "File:Magpie Begging.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Magpie_Begging.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "license": "CC BY-SA 4.0",
+      "size": 141981
+    },
+    "junglefowl": {
+      "file": "/game-assets/sounds/junglefowl.ogg",
+      "title": "File:G-sonnerati.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/G-sonnerati.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "license": "CC BY-SA 3.0",
+      "size": 41648
+    }
+  },
+  "photos": {
+    "kingfisher": {
+      "file": "/game-assets/birds/kingfisher-photo.jpg",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Alcedo_atthis_-England-8_%28cropped%29.jpg/960px-Alcedo_atthis_-England-8_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "peacock": {
+      "file": "/game-assets/birds/peacock-photo.jpg",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Peacock_on_tree_%2852077240794%29.jpg/960px-Peacock_on_tree_%2852077240794%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "parrot": {
+      "file": "/game-assets/birds/parrot-photo.jpg",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Rose-ringed_parakeet_%28Psittacula_krameri_borealis%29_male_Jaipur_2.jpg/960px-Rose-ringed_parakeet_%28Psittacula_krameri_borealis%29_male_Jaipur_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "hummingbird": {
+      "file": "/game-assets/birds/hummingbird-photo.jpg",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Archilochus_colubris_-flying_-male-8.jpg/960px-Archilochus_colubris_-flying_-male-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "eagle": {
+      "file": "/game-assets/birds/eagle-photo.jpg",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg/960px-015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "owl": {
+      "file": "/game-assets/birds/owl-photo.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Strix_aluco_3_%28Martin_Mecnarowski%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "junglefowl": {
+      "file": "/game-assets/birds/junglefowl-photo.jpg",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Flickr_-_Rainbirder_-_Ceylon_Junglefowl_%28Gallus_lafayetii%29_Male.jpg/960px-Flickr_-_Rainbirder_-_Ceylon_Junglefowl_%28Gallus_lafayetii%29_Male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "blue-magpie": {
+      "file": "/game-assets/birds/blue-magpie-photo.jpg",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Sri_Lanka_blue_magpie_%28Urocissa_ornata%29.jpg/960px-Sri_Lanka_blue_magpie_%28Urocissa_ornata%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    }
+  }
+}

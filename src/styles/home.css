@@ -1,0 +1,115 @@
+/* ============================================================================
+ * Homepage Editorial Sections & Hero Styling
+ * ============================================================================ */
+
+.bw-hero {
+  position: relative;
+  min-height: clamp(540px, 78vh, 760px);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background-color: #0e241b;
+}
+
+.bw-hero-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 28%;
+  transform: scale(1.02);
+}
+
+.bw-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    98deg,
+    rgba(11, 31, 24, 0.9) 0%,
+    rgba(19, 50, 39, 0.72) 48%,
+    rgba(19, 50, 39, 0.28) 100%
+  );
+}
+
+.bw-category-card {
+  position: relative;
+  border-radius: 1.35rem;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: flex-end;
+  isolation: isolate;
+  box-shadow: 0 14px 34px -16px rgba(19, 50, 39, 0.24);
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.32s ease;
+}
+
+.bw-category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 24px 48px -18px rgba(19, 50, 39, 0.35);
+}
+
+.bw-category-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  z-index: -2;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.bw-category-card:hover img {
+  transform: scale(1.08);
+}
+
+.bw-category-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    to top,
+    rgba(11, 31, 24, 0.88) 0%,
+    rgba(11, 31, 24, 0.38) 52%,
+    rgba(11, 31, 24, 0.08) 100%
+  );
+}
+
+.bw-habitat-card {
+  position: relative;
+  border-radius: 1.35rem;
+  overflow: hidden;
+  background-color: #ffffff;
+  border: 1px solid var(--bw-border);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bw-habitat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 22px 46px -18px rgba(19, 50, 39, 0.22);
+}
+
+.bw-fact-card {
+  background: linear-gradient(155deg, #ffffff 0%, #f5f9f6 100%);
+  border: 1px solid var(--bw-border);
+  border-radius: 1.35rem;
+  padding: 1.75rem;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.bw-fact-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(29, 77, 60, 0.3);
+  box-shadow: 0 18px 40px -18px rgba(19, 50, 39, 0.16);
+}
+
+.bw-game-banner {
+  background: radial-gradient(circle at 85% 20%, rgba(88, 158, 130, 0.32), transparent 52%),
+    linear-gradient(125deg, #133227 0%, #1d4d3c 55%, #235c47 100%);
+  border-radius: 2rem;
+  position: relative;
+  overflow: hidden;
+}

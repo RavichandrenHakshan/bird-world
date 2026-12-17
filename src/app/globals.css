@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-playfair: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-jakarta: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --bw-forest: #133227;
+  --bw-forest-mid: #1d4d3c;
+  --bw-forest-soft: #25614b;
+  --bw-cream: #faf7f0;
+  --bw-cream-deep: #f2ece0;
+  --bw-sage: #f1f6f1;
+  --bw-ink: #16231d;
+  --bw-muted: #52635b;
+  --bw-ochre: #be7f2b;
+  --bw-border: rgba(19, 50, 39, 0.11);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bw-cream);
+  color: var(--bw-ink);
+}
+
+body {
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  background-color: var(--bw-cream);
+  color: var(--bw-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-editorial {
+  font-family: var(--font-playfair), Georgia, serif;
+  letter-spacing: -0.015em;
+}
+
+/* Smooth focus accessibility */
+*:focus-visible {
+  outline: 2px solid var(--bw-forest-soft);
+  outline-offset: 2px;
+}
+
+/* Subtle fade-in entrance */
+@keyframes bwFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.bw-animate-in {
+  animation: bwFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}

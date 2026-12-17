@@ -1,0 +1,156 @@
+/* ============================================================================
+ * Bird World — Dedicated Admin Dashboard Stylesheet (Isolated from Public Site)
+ * ============================================================================ */
+
+.admin-shell {
+  min-height: 100vh;
+  display: flex;
+  background-color: #f3f5f4;
+  color: #13221c;
+}
+
+.admin-sidebar {
+  width: 268px;
+  background: linear-gradient(180deg, #0d231b 0%, #133227 100%);
+  color: #e6f0eb;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.admin-nav-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.72rem 1rem;
+  border-radius: 0.75rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #c2d6cc;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  text-align: left;
+}
+
+.admin-nav-btn:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+.admin-nav-btn.active {
+  background-color: #25614b;
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 8px 20px -10px rgba(0, 0, 0, 0.45);
+}
+
+.admin-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-topbar {
+  height: 68px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e1e8e4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.admin-card {
+  background-color: #ffffff;
+  border: 1px solid #e1e8e4;
+  border-radius: 1rem;
+  box-shadow: 0 4px 16px -8px rgba(13, 35, 27, 0.08);
+}
+
+.admin-input {
+  width: 100%;
+  padding: 0.62rem 0.85rem;
+  border-radius: 0.65rem;
+  border: 1px solid #ccd8d2;
+  background-color: #fbfcfb;
+  font-size: 0.88rem;
+  color: #13221c;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.admin-input:focus {
+  outline: none;
+  border-color: #1d4d3c;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(29, 77, 60, 0.12);
+}
+
+.admin-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.62rem 1.15rem;
+  border-radius: 0.65rem;
+  background-color: #133227;
+  color: #ffffff;
+  font-size: 0.86rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.admin-btn-primary:hover {
+  background-color: #1d4d3c;
+}
+
+.admin-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.58rem 1rem;
+  border-radius: 0.65rem;
+  background-color: #ffffff;
+  border: 1px solid #ccd8d2;
+  color: #1c332a;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.admin-btn-outline:hover {
+  background-color: #f1f6f3;
+}
+
+.admin-btn-danger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.48rem 0.78rem;
+  border-radius: 0.55rem;
+  background-color: #fff1f2;
+  border: 1px solid #fecdd3;
+  color: #be123c;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: background-color 0.15s ease;
+}
+
+.admin-btn-danger:hover {
+  background-color: #ffe4e6;
+}
+
+.admin-login-bg {
+  min-height: 100vh;
+  background: radial-gradient(circle at top right, #1f5340 0%, #0d231b 65%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}

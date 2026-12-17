@@ -1,0 +1,148 @@
+/* ============================================================================
+ * Bird Flight Challenge — Dedicated Game & Bird Selection Stylesheet
+ * ============================================================================ */
+
+.bf-page {
+  background: radial-gradient(circle at top center, #e9f3ed 0%, #faf7f0 55%, #f2ece0 100%);
+  min-height: calc(100vh - 80px);
+}
+
+/* Bird Selection Card */
+.bf-bird-select-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 1.35rem;
+  overflow: hidden;
+  background-color: #ffffff;
+  border: 2px solid rgba(19, 50, 39, 0.12);
+  box-shadow: 0 12px 30px -18px rgba(19, 50, 39, 0.22);
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.22s ease,
+    box-shadow 0.26s ease;
+}
+
+.bf-bird-select-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(29, 77, 60, 0.45);
+  box-shadow: 0 22px 44px -18px rgba(19, 50, 39, 0.3);
+}
+
+.bf-bird-select-card.selected {
+  border-color: #133227;
+  box-shadow: 0 0 0 4px rgba(37, 97, 75, 0.2),
+    0 24px 48px -18px rgba(19, 50, 39, 0.34);
+  transform: translateY(-3px);
+}
+
+.bf-stage-shell {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 3 / 4;
+  border-radius: 1.75rem;
+  overflow: hidden;
+  box-shadow: 0 28px 64px -22px rgba(13, 35, 27, 0.42),
+    0 0 0 6px rgba(255, 255, 255, 0.85);
+  background-color: #72b8c8;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+.bf-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.bf-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  text-align: center;
+  background: linear-gradient(
+    to bottom,
+    rgba(11, 31, 24, 0.42) 0%,
+    rgba(11, 31, 24, 0.68) 100%
+  );
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.bf-score-pill {
+  position: absolute;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  min-width: 68px;
+  padding: 0.35rem 1.25rem;
+  border-radius: 9999px;
+  background: rgba(13, 35, 27, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  font-family: var(--font-playfair), Georgia, serif;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.1;
+  text-align: center;
+  backdrop-filter: blur(6px);
+  pointer-events: none;
+}
+
+.bf-hud-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background: rgba(13, 35, 27, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  backdrop-filter: blur(6px);
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.bf-hud-btn:hover {
+  background: rgba(13, 35, 27, 0.9);
+  transform: scale(1.05);
+}
+
+.bf-card {
+  background: rgba(250, 247, 240, 0.96);
+  color: #133227;
+  border-radius: 1.5rem;
+  padding: 1.5rem 1.4rem;
+  width: 100%;
+  max-width: 350px;
+  box-shadow: 0 24px 48px -16px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.bf-play-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.85rem 1.5rem;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #1d4d3c 0%, #133227 100%);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.96rem;
+  box-shadow: 0 12px 26px -10px rgba(19, 50, 39, 0.65);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.bf-play-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 34px -12px rgba(19, 50, 39, 0.75);
+}

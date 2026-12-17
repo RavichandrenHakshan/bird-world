@@ -1,0 +1,218 @@
+{
+  "birds": {
+    "sri-lanka-junglefowl": {
+      "file": "/images/birds/sri-lanka-junglefowl.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/22/Flickr_-_Rainbirder_-_Ceylon_Junglefowl_%28Gallus_lafayetii%29_Male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "title": "Sri Lankan junglefowl",
+      "width": 1200,
+      "height": 835
+    },
+    "sri-lanka-blue-magpie": {
+      "file": "/images/birds/sri-lanka-blue-magpie.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Sri_Lanka_blue_magpie_%28Urocissa_ornata%29.jpg/1280px-Sri_Lanka_blue_magpie_%28Urocissa_ornata%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Sri Lanka blue magpie",
+      "width": 1280,
+      "height": 1620
+    },
+    "sri-lanka-hanging-parrot": {
+      "file": "/images/birds/sri-lanka-hanging-parrot.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Loriculus_beryllinus_-Sri_Lanka_-adult-8.jpg/1280px-Loriculus_beryllinus_-Sri_Lanka_-adult-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Sri Lanka hanging parrot",
+      "width": 1280,
+      "height": 853
+    },
+    "sri-lanka-grey-hornbill": {
+      "file": "/images/birds/sri-lanka-grey-hornbill.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Sri_Lanka_grey_hornbill_%28Ocyceros_gingalensis%29.jpg/1280px-Sri_Lanka_grey_hornbill_%28Ocyceros_gingalensis%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Sri Lanka grey hornbill",
+      "width": 1280,
+      "height": 1280
+    },
+    "sri-lanka-whistling-thrush": {
+      "file": "/images/birds/sri-lanka-whistling-thrush.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Myophonus_blighi_male.JPG/1280px-Myophonus_blighi_male.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Sri Lanka whistling thrush",
+      "width": 1280,
+      "height": 853
+    },
+    "red-faced-malkoha": {
+      "file": "/images/birds/red-faced-malkoha.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Red-faced_Malkoha_x.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "title": "Red-faced malkoha",
+      "width": 538,
+      "height": 393
+    },
+    "indian-peafowl": {
+      "file": "/images/birds/indian-peafowl.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Peacock_on_tree_%2852077240794%29.jpg/1280px-Peacock_on_tree_%2852077240794%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Indian peafowl",
+      "width": 1280,
+      "height": 1920
+    },
+    "white-throated-kingfisher": {
+      "file": "/images/birds/white-throated-kingfisher.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/White-throated_kingfisher_%28Halcyon_smyrnensis%29_Galle.jpg/1280px-White-throated_kingfisher_%28Halcyon_smyrnensis%29_Galle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "White-throated kingfisher",
+      "width": 1280,
+      "height": 1033
+    },
+    "white-bellied-sea-eagle": {
+      "file": "/images/birds/white-bellied-sea-eagle.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/White-bellied_Sea-eagle_0A2A8670.jpg/1280px-White-bellied_Sea-eagle_0A2A8670.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "White-bellied sea eagle",
+      "width": 1280,
+      "height": 853
+    },
+    "indian-paradise-flycatcher": {
+      "file": "/images/birds/indian-paradise-flycatcher.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Indian_paradise_flycatcher_%282018%29.jpg/1280px-Indian_paradise_flycatcher_%282018%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Indian paradise flycatcher",
+      "width": 1280,
+      "height": 1920
+    },
+    "peregrine-falcon": {
+      "file": "/images/birds/peregrine-falcon.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg/1280px-Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Peregrine falcon",
+      "width": 1280,
+      "height": 1557
+    },
+    "snowy-owl": {
+      "file": "/images/birds/snowy-owl.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/SnowyOwlAmericanBlackDuck.jpg/1280px-SnowyOwlAmericanBlackDuck.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Snowy owl",
+      "width": 1280,
+      "height": 853
+    },
+    "greater-flamingo": {
+      "file": "/images/birds/greater-flamingo.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/010_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg/1280px-010_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Greater flamingo",
+      "width": 1280,
+      "height": 853
+    },
+    "atlantic-puffin": {
+      "file": "/images/birds/atlantic-puffin.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Puffin_%28Fratercula_arctica%29.jpg/1280px-Puffin_%28Fratercula_arctica%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Atlantic puffin",
+      "width": 1280,
+      "height": 1280
+    },
+    "resplendent-quetzal": {
+      "file": "/images/birds/resplendent-quetzal.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Resplendent_quetzal_san_gerardo_de_dota_3.31.24_DSC_3989-topaz-denoiseraw.jpg/1280px-Resplendent_quetzal_san_gerardo_de_dota_3.31.24_DSC_3989-topaz-denoiseraw.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Resplendent quetzal",
+      "width": 1280,
+      "height": 1600
+    },
+    "scarlet-macaw": {
+      "file": "/images/birds/scarlet-macaw.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg/1280px-Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Scarlet macaw",
+      "width": 1280,
+      "height": 853
+    },
+    "toco-toucan": {
+      "file": "/images/birds/toco-toucan.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_%28cropped%29.jpg/1280px-006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Toco toucan",
+      "width": 1280,
+      "height": 820
+    },
+    "barn-swallow": {
+      "file": "/images/birds/barn-swallow.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Rauchschwalbe_Hirundo_rustica.jpg/1280px-Rauchschwalbe_Hirundo_rustica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Barn swallow",
+      "width": 1280,
+      "height": 853
+    }
+  },
+  "habitats": {
+    "rainforests": {
+      "file": "/images/habitats/rainforests.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/20160128_Sri_Lanka_4132_Sinharaja_Forest_Preserve_sRGB_%2825674474901%29.jpg/1280px-20160128_Sri_Lanka_4132_Sinharaja_Forest_Preserve_sRGB_%2825674474901%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Sinharaja Forest Reserve",
+      "width": 1280,
+      "height": 960
+    },
+    "wetlands": {
+      "file": "/images/habitats/wetlands.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Wildlife_Preserve_Near_Kirinda%2C_Sri_Lanka.jpg/1280px-Wildlife_Preserve_Near_Kirinda%2C_Sri_Lanka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Bundala National Park",
+      "width": 1280,
+      "height": 953
+    },
+    "grasslands": {
+      "file": "/images/habitats/grasslands.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Srilankamountainforest.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "title": "Horton Plains National Park",
+      "width": 1024,
+      "height": 768
+    },
+    "coastal-areas": {
+      "file": "/images/habitats/coastal-areas.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Yala_Beach.jpg/1280px-Yala_Beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Yala National Park",
+      "width": 1280,
+      "height": 720
+    },
+    "mountains": {
+      "file": "/images/habitats/mountains.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Knuckles_Range.JPG/1280px-Knuckles_Range.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Knuckles Mountain Range",
+      "width": 1280,
+      "height": 888
+    },
+    "gardens": {
+      "file": "/images/habitats/gardens.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Botanical_Garden_of_Peradeniya_03.jpg/1280px-Botanical_Garden_of_Peradeniya_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Royal Botanic Gardens, Peradeniya",
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "gallery": {
+    "hero-kingfisher": {
+      "file": "/images/gallery/hero-kingfisher.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Alcedo_atthis_-England-8_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "title": "Common kingfisher",
+      "width": 1439,
+      "height": 1439
+    },
+    "gallery-bee-eater": {
+      "file": "/images/gallery/gallery-bee-eater.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Blue-tailed_Bee-eater_in_Sundarbans_National_Park_July_2025_by_Tisha_Mukherjee_03.jpg/1280px-Blue-tailed_Bee-eater_in_Sundarbans_National_Park_July_2025_by_Tisha_Mukherjee_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Blue-tailed bee-eater",
+      "width": 1280,
+      "height": 853
+    },
+    "gallery-stork": {
+      "file": "/images/gallery/gallery-stork.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/P-Stork-Sandeep.jpg/1280px-P-Stork-Sandeep.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Painted stork",
+      "width": 1280,
+      "height": 910
+    },
+    "gallery-sunbird": {
+      "file": "/images/gallery/gallery-sunbird.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/PR-SunbirdM-Sandeep.jpg/1280px-PR-SunbirdM-Sandeep.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Purple-rumped sunbird",
+      "width": 1280,
+      "height": 1028
+    },
+    "gallery-eagle": {
+      "file": "/images/gallery/gallery-eagle.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg/1280px-Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Bald eagle",
+      "width": 1280,
+      "height": 1024
+    },
+    "gallery-heron": {
+      "file": "/images/gallery/gallery-heron.jpg",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ardpur2_%28cropped%29.jpg/1280px-Ardpur2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Purple heron",
+      "width": 1280,
+      "height": 803
+    }
+  }
+}

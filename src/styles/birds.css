@@ -1,0 +1,74 @@
+/* ============================================================================
+ * Explore Birds, Bird Details, Sri Lanka, Families & Gallery Styling
+ * ============================================================================ */
+
+.bw-search-panel {
+  background: #ffffff;
+  border: 1px solid var(--bw-border);
+  border-radius: 1.5rem;
+  box-shadow: 0 16px 40px -20px rgba(19, 50, 39, 0.16);
+}
+
+.bw-filter-select,
+.bw-search-input {
+  width: 100%;
+  border: 1px solid rgba(19, 50, 39, 0.18);
+  border-radius: 0.85rem;
+  background-color: #faf9f5;
+  color: var(--bw-ink);
+  font-size: 0.92rem;
+  padding: 0.72rem 1rem;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bw-filter-select:focus,
+.bw-search-input:focus {
+  outline: none;
+  border-color: var(--bw-forest);
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(29, 77, 60, 0.12);
+}
+
+.bw-detail-hero-frame {
+  position: relative;
+  border-radius: 1.75rem;
+  overflow: hidden;
+  background-color: #e4ece6;
+  aspect-ratio: 4 / 3;
+  box-shadow: 0 28px 60px -24px rgba(19, 50, 39, 0.28);
+}
+
+.bw-detail-hero-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.bw-spec-card {
+  background: #ffffff;
+  border: 1px solid var(--bw-border);
+  border-radius: 1.25rem;
+  padding: 1.35rem 1.45rem;
+}
+
+.bw-gallery-tile {
+  position: relative;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  cursor: pointer;
+  background: #e6ede7;
+  aspect-ratio: 4 / 3;
+}
+
+.bw-gallery-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.bw-gallery-tile:hover img {
+  transform: scale(1.07);
+}

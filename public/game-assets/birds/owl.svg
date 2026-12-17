@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" fill="none">
+  <!-- Short rounded barred owl tail -->
+  <path d="M35 55 L14 54 L16 64 L36 62 Z" fill="#7A563A"/>
+  <!-- Plump rounded cream-and-chestnut owl body -->
+  <ellipse cx="58" cy="54" rx="24" ry="18" fill="#B58E65"/>
+  <ellipse cx="62" cy="58" rx="17" ry="12" fill="#E8D8C0"/>
+  <!-- Warm breast barring streaks -->
+  <path d="M52 54 L56 62 M60 53 L64 63 M68 54 L71 61" stroke="#7A5538" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Broad rounded silent-flight wing -->
+  <path d="M36 51 C41 28, 63 26, 70 45 C64 55, 48 58, 36 51 Z" fill="#8B6242" stroke="#5A3D28" stroke-width="1.5"/>
+  <circle cx="48" cy="43" r="2.5" fill="#E9DAC3"/>
+  <circle cx="56" cy="39" r="2.5" fill="#E9DAC3"/>
+  <circle cx="54" cy="48" r="2.2" fill="#E9DAC3"/>
+  <!-- Distinctive large round owl head -->
+  <circle cx="80" cy="37" r="17.5" fill="#9A6E4A"/>
+  <!-- Prominent pale facial disc -->
+  <ellipse cx="83" cy="38" rx="13.5" ry="12.5" fill="#EBDCC6" stroke="#6E4B32" stroke-width="1.6"/>
+  <path d="M74 30 C79 32, 83 34, 86 38 C89 34, 92 31, 95 30" stroke="#7B563A" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Large expressive dark owl eyes -->
+  <circle cx="79" cy="36.5" r="4.8" fill="#18120E"/>
+  <circle cx="91.5" cy="36.5" r="4.5" fill="#18120E"/>
+  <circle cx="80.3" cy="35" r="1.5" fill="#FFFFFF"/>
+  <circle cx="92.7" cy="35" r="1.4" fill="#FFFFFF"/>
+  <!-- Small tucked golden owl beak -->
+  <path d="M84.5 39.5 L88 45.5 L89.5 39.5 Z" fill="#E4B33D"/>
+</svg>
